@@ -1,5 +1,3 @@
-Welcome to the LCARS-Javascript-Framework wiki!
-
 LCARS-Javascript-Framework
 ==========================
 
